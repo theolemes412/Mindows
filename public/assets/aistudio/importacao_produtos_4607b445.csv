@@ -1,0 +1,21 @@
+﻿codigo_qr;nome;categoria;fabricante;descricao;preco_compra;preco_venda;estoque_atual;estoque_minimo
+10421;Mouse Óptico USB;Periféricos;Genérico;Mouse óptico com fio USB, 1000 DPI;21,60;38,98;574;57
+10854;Teclado USB Padrão;Periféricos;Genérico;Teclado com fio USB, layout ABNT2;29,86;52,04;220;22
+11209;Combo Teclado/Mouse;Periféricos;Genérico;Combo teclado e mouse com fio USB;75,20;107,17;189;19
+11932;Mousepad Básico;Periféricos;Genérico;Mousepad básico antiderrapante;9,91;17,84;202;20
+12340;Cabo HDMI 2m;Cabos & Energia;Genérico;Cabo HDMI de 2 metros;11,20;17,61;65;10
+12785;Cabo de Rede 5m;Redes;Genérico;Cabo de rede RJ45 de 5 metros;13,37;19,90;1447;145
+13102;Pendrive 32GB;Armazenamento;Genérico;Pendrive USB com 32GB;20,97;35,70;1217;122
+13567;Pendrive 64GB;Armazenamento;Genérico;Pendrive USB com 64GB;30,11;43,15;1565;156
+14098;SSD SATA 240GB;Armazenamento;Genérico;SSD SATA III de 240GB 2,5 polegadas;116,53;174,27;707;71
+14412;SSD SATA 480GB;Armazenamento;Genérico;SSD SATA III de 480GB 2,5 polegadas;125,03;213,14;1574;157
+14890;Memória DDR4 8GB;Hardware;Genérico;Memória RAM DDR4 de 8GB para desktop;86,82;153,46;209;21
+15233;Fonte ATX 500W;Hardware;Genérico;Fonte ATX de 500W para desktop;109,09;179,29;552;55
+15671;Filtro de Linha 5T;Cabos & Energia;Genérico;Filtro de linha com 5 tomadas;41,85;62,09;1109;111
+16104;Adaptador Wi-Fi USB;Redes;Genérico;Adaptador Wi-Fi USB sem fio;20,62;29,17;172;17
+16589;Roteador Wi-Fi 300M;Redes;Genérico;Roteador Wi-Fi 300Mbps;68,02;98,44;1277;128
+17025;Headset P2 com Mic;Áudio & Fones;Genérico;Headset com microfone, conector P2;50,71;82,93;404;40
+17490;Caixa de Som USB;Áudio & Fones;Genérico;Caixa de som com alimentação USB;35,45;63,55;477;48
+17911;Webcam HD 720p;Periféricos;Genérico;Webcam HD 720p com microfone;87,28;121,65;1762;176
+18346;Pasta Térmica 5g;Hardware;Genérico;Pasta térmica em seringa de 5g;5,14;9,06;580;58
+18802;Bateria Placa-Mãe;Hardware;Genérico;Bateria CR2032 para placa-mãe;6,08;8,79;344;34

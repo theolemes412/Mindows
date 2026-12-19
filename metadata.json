@@ -1,0 +1,10 @@
+{
+  "name": "MIndows — Sistema Comercial Integrado",
+  "description": "Sistema comercial completo para loja de eletrônicos com Plataformas de Estoque (QR Code), Vendedores e Comissões, e Caixa/PDV integrados.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
